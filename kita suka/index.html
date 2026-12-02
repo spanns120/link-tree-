@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>link gua</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0c0c0f;
+            color: white;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* HEADER */
+
+        header {
+            text-align: center;
+            padding: 100px 20px 80px;
+        }
+
+        header h1 {
+            font-size: clamp(35px, 6vw, 65px);
+            margin-bottom: 15px;
+            letter-spacing: -2px;
+        }
+
+        header p {
+            color: #888;
+            font-size: 14px;
+        }
+
+        /* SECTION */
+
+        .vertical-section {
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            min-height: 100px;
+            margin-bottom: 25px;
+            padding: 30px;
+            border: 1px solid #303038;
+            border-radius: 18px;
+            background: #18181e;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: border-color 0.3s;
+            opacity: 0;
+        }
+
+        .card:hover {
+            border-color: #a78bfa;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        .card span {
+            color: #888;
+            font-size: 13px;
+        }
+
+        /* HORIZONTAL SECTION */
+
+        .horizontal-section {
+            padding: 100px 0;
+            overflow: hidden;
+        }
+
+        .horizontal-title {
+            padding: 0 8%;
+            margin-bottom: 40px;
+        }
+
+        .horizontal-title h2 {
+            font-size: clamp(28px, 5vw, 45px);
+        }
+
+        .horizontal-title p {
+            color: #888;
+            margin-top: 10px;
+        }
+
+        .horizontal-wrapper {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .horizontal-track {
+            display: flex;
+            gap: 25px;
+            padding: 20px 8%;
+            width: max-content;
+        }
+
+        .horizontal-card {
+            width: min(75vw, 350px);
+            height: 280px;
+            flex-shrink: 0;
+            background: #18181e;
+            border: 1px solid #303038;
+            border-radius: 22px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+
+        .horizontal-card:hover {
+            border-color: #a78bfa;
+        }
+
+        .horizontal-card h2 {
+            font-size: 25px;
+        }
+
+        .horizontal-card span {
+            color: #888;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 100px 20px;
+            text-align: center;
+            color: #777;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+            header {
+                padding-top: 80px;
+            }
+
+            .card {
+                padding: 23px;
+            }
+
+            .horizontal-card {
+                height: 230px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>link tree gua</h1>
+        <p>daftar link</p>
+    </header>
+
+
+    <!-- VERTICAL CARDS 1-5 -->
+
+    <section class="vertical-section">
+
+        <div class="card">
+            <div>
+                <h2>whatssap</h2>
+                <a href=" https://wa.me/62881036157527?text=Halo%20kak" target="_blank">whatssap saya
+                </a>
+            </div>
+            <span>↗</span>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>TikTok</h2>
+                <a href="https://www.tiktok.com/@_v1a2n3_?_r=1&_t=ZS-9BtHpp18ZFZ" target="_blank">TikTok saya</a>
+            </div>
+            <span>↗</span>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Instagram</h2>
+                <a href="https://www.instagram.com/_v1a2n3_?jplx=d2xseTg0eHFpNXRy">Instagram saya</a>
+            </div>
+            <span>↗</span>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Spotify</h2>
+                <a href="https://open.spotify.com/playlist/4TydgmAR89KklHvjPMGopd?si=PpeFiQzWTyeSpcGydTV_Aw&utm_source=copy-link&sci=spotify%3Acard-config%3A5mPrFU9Q8CD0NSnLZ87LxS">Spotify saya</a>
+            </div>
+            <span>↗</span>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2>Facebook</h2>
+               <a href="https://www.facebook.com/share/1FnmjrH8fQ/">Facebook saya</a>
+            </div>
+            <span>↗</span>
+        </div>
+
+    </section>
+
+
+    <!-- HORIZONTAL CARDS 6-10 -->
+
+    <section class="horizontal-section">
+
+    <div class="horizontal-title">
+        <h2>my profile.</h2>
+        <p>you can see my profile in here.</p>
+    </div>
+
+    <div class="horizontal-wrapper">
+        <div class="horizontal-track">
+
+            <div class="horizontal-card">
+                <img src="images/images/pp wa.jpeg" alt="WhatsApp">
+                <h2>WhatsApp</h2>
+            </div>
+
+            <div class="horizontal-card">
+                <img src="images/images/pp tt.jpeg" alt="TikTok">
+                <h2>TikTok</h2>
+            </div>
+
+            <div class="horizontal-card">
+                <img src="images/images/pp ig.jpeg" alt="Instagram">
+                <h2>Instagram</h2>
+            </div>
+
+            <div class="horizontal-card">
+                <img src="images/images/pp spotify.jpeg" alt="Spotify">
+                <h2>Spotify</h2>
+            </div>
+
+            <div class="horizontal-card">
+                <img src="images/images/pp fb.jpeg" alt="Facebook">
+                <h2>Facebook</h2>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+</section>
+
+
+    <footer>
+        <p>© 2026 My Link Space</p>
+    </footer>
+
+
+    <!-- GSAP ANIMATION -->
+
+    <script>
+
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 1. Animasi card vertikal
+
+        gsap.utils.toArray(".card").forEach((card, index) => {
+
+            gsap.to(card, {
+                opacity: 1,
+                y: 0,
+                duration: 0.8,
+                ease: "power3.out",
+
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 85%",
+                    toggleActions: "play none none reverse"
+                }
+            });
+
+            gsap.set(card, {
+                y: 60
+            });
+
+        });
+
+
+        // 2. Horizontal scrolling
+
+        const track = document.querySelector(".horizontal-track");
+
+        const getScrollAmount = () => {
+            return track.scrollWidth -
+                   document.querySelector(".horizontal-wrapper").clientWidth;
+        };
+
+        gsap.to(track, {
+
+            x: () => -getScrollAmount(),
+
+            ease: "none",
+
+            scrollTrigger: {
+                trigger: ".horizontal-section",
+                start: "top top",
+                end: () => "+=" + getScrollAmount(),
+                pin: true,
+                scrub: 1,
+                invalidateOnRefresh: true
+            }
+
+        });
+
+
+        // 3. Animasi masuk horizontal cards
+
+        gsap.from(".horizontal-card", {
+            opacity: 0,
+            y: 60,
+            duration: 0.8,
+            stagger: 0.15,
+            ease: "power3.out",
+
+            scrollTrigger: {
+                trigger: ".horizontal-section",
+                start: "top 75%",
+                toggleActions: "play none none reverse"
+            }
+        });
+
+
+        // 4. Hover animation
+
+        document.querySelectorAll(
+            ".card, .horizontal-card"
+        ).forEach(card => {
+
+            card.addEventListener("mouseenter", () => {
+
+                gsap.to(card, {
+                    scale: 1.035,
+                    y: -5,
+                    duration: 0.3,
+                    ease: "power2.out"
+                });
+
+            });
+
+            card.addEventListener("mouseleave", () => {
+
+                gsap.to(card, {
+                    scale: 1,
+                    y: 0,
+                    duration: 0.3,
+                    ease: "power2.out"
+                });
+
+            });
+
+        });
+
+
+        // Refresh ScrollTrigger
+
+        window.addEventListener("load", () => {
+            ScrollTrigger.refresh();
+        });
+    </script>
+</body>
+</html>
