@@ -1,0 +1,142 @@
+/* HORIZONTAL CARD */
+
+.horizontal-card {
+    width: 280px;
+    height: 380px;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    background: #18181e;
+    border: 1px solid #303038;
+    border-radius: 22px;
+    padding: 12px;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+/* GAMBAR */
+
+.horizontal-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 14px;
+    display: block;
+}
+
+/* JUDUL CARD */
+
+.horizontal-card h2 {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    padding: 18px 12px;
+    background: rgba(0,0,0,0.75);
+    color: white;
+    border-radius: 0 0 14px 14px;
+    font-size: 20px;
+}
+
+/* HOVER */
+
+.horizontal-card:hover {
+    border-color: #a78bfa;
+}
+/* HORIZONTAL SECTION */
+
+.horizontal-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 5%;
+    overflow: hidden;
+    background: #08080c;
+}
+
+.horizontal-title {
+    margin-bottom: 40px;
+    color: white;
+}
+
+/* PEMBUNGKUS CARD */
+
+.horizontal-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* JAJARAN CARD */
+
+.horizontal-track {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 25px;
+    width: max-content;
+}
+
+/* CARD */
+
+.horizontal-card {
+    width: 280px;
+    height: 380px;
+    flex: 0 0 280px;
+    position: relative;
+    overflow: hidden;
+    background: #18181e;
+    border: 1px solid #303038;
+    border-radius: 22px;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* GAMBAR */
+
+.horizontal-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 22px;
+}
+
+/* JUDUL */
+
+.horizontal-card h2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 15px;
+    margin: 0;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(0,0,0,0.9)
+    );
+    font-size: 20px;
+}
+
+/* HOVER */
+
+.horizontal-card:hover {
+    border-color: #a78bfa;
+}
+.card a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.card a:visited {
+    color: #aaa;
+}
+
+.card a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.card a:active {
+    color: white;
+}
