@@ -1,48 +1,3 @@
-/* HORIZONTAL CARD */
-
-.horizontal-card {
-    width: 280px;
-    height: 380px;
-    flex-shrink: 0;
-    position: relative;
-    overflow: hidden;
-    background: #18181e;
-    border: 1px solid #303038;
-    border-radius: 22px;
-    padding: 12px;
-    cursor: pointer;
-    transition: border-color 0.3s;
-}
-
-/* GAMBAR */
-
-.horizontal-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    border-radius: 14px;
-    display: block;
-}
-
-/* JUDUL CARD */
-
-.horizontal-card h2 {
-    position: absolute;
-    bottom: 12px;
-    left: 12px;
-    right: 12px;
-    padding: 18px 12px;
-    background: rgba(0,0,0,0.75);
-    color: white;
-    border-radius: 0 0 14px 14px;
-    font-size: 20px;
-}
-
-/* HOVER */
-
-.horizontal-card:hover {
-    border-color: #a78bfa;
-}
 /* HORIZONTAL SECTION */
 
 .horizontal-section {
@@ -58,8 +13,6 @@
     color: white;
 }
 
-/* PEMBUNGKUS CARD */
-
 .horizontal-wrapper {
     width: 100%;
     overflow: hidden;
@@ -74,7 +27,7 @@
     width: max-content;
 }
 
-/* CARD */
+/* HORIZONTAL CARD */
 
 .horizontal-card {
     width: 280px;
@@ -87,6 +40,7 @@
     border-radius: 22px;
     padding: 0;
     cursor: pointer;
+    transition: border-color 0.3s;
 }
 
 /* GAMBAR */
@@ -99,7 +53,7 @@
     border-radius: 22px;
 }
 
-/* JUDUL */
+/* JUDUL CARD */
 
 .horizontal-card h2 {
     position: absolute;
@@ -121,6 +75,9 @@
 .horizontal-card:hover {
     border-color: #a78bfa;
 }
+
+/* LINK */
+
 .card a {
     color: #aaa;
     text-decoration: none;
