@@ -175,7 +175,6 @@
         <p>daftar link</p>
     </header>
 
-
     <!-- VERTICAL CARDS 1-5 -->
 
     <section class="vertical-section">
@@ -216,64 +215,58 @@
         <div class="card">
             <div>
                 <h2>Facebook</h2>
-               <a href="https://www.facebook.com/share/1FnmjrH8fQ/">Facebook saya</a>
+                <a href="https://www.facebook.com/share/1FnmjrH8fQ/">Facebook saya</a>
             </div>
             <span>↗</span>
         </div>
 
     </section>
 
-
     <!-- HORIZONTAL CARDS 6-10 -->
 
     <section class="horizontal-section">
 
-    <div class="horizontal-title">
-        <h2>my profile.</h2>
-        <p>you can see my profile in here.</p>
-    </div>
-
-    <div class="horizontal-wrapper">
-        <div class="horizontal-track">
-
-            <div class="horizontal-card">
-                <img src="images/images/pp wa.jpeg" alt="WhatsApp">
-                <h2>WhatsApp</h2>
-            </div>
-
-            <div class="horizontal-card">
-                <img src="images/images/pp tt.jpeg" alt="TikTok">
-                <h2>TikTok</h2>
-            </div>
-
-            <div class="horizontal-card">
-                <img src="images/images/pp ig.jpeg" alt="Instagram">
-                <h2>Instagram</h2>
-            </div>
-
-            <div class="horizontal-card">
-                <img src="images/images/pp spotify.jpeg" alt="Spotify">
-                <h2>Spotify</h2>
-            </div>
-
-            <div class="horizontal-card">
-                <img src="images/images/pp fb.jpeg" alt="Facebook">
-                <h2>Facebook</h2>
-            </div>
-
+        <div class="horizontal-title">
+            <h2>my profile.</h2>
+            <p>you can see my profile in here.</p>
         </div>
-    </div>
 
-</section>
+        <div class="horizontal-wrapper">
+            <div class="horizontal-track">
 
+                <div class="horizontal-card">
+                    <img src="./images/images/pp%20wa.jpeg" alt="WhatsApp">
+                    <h2>WhatsApp</h2>
+                </div>
 
-</section>
+                <div class="horizontal-card">
+                    <img src="./images/images/pp%20tt.jpeg" alt="TikTok">
+                    <h2>TikTok</h2>
+                </div>
 
+                <div class="horizontal-card">
+                    <img src="./images/images/pp%20ig.jpeg" alt="Instagram">
+                    <h2>Instagram</h2>
+                </div>
+
+                <div class="horizontal-card">
+                    <img src="./images/images/pp%20spotify.jpeg" alt="Spotify">
+                    <h2>Spotify</h2>
+                </div>
+
+                <div class="horizontal-card">
+                    <img src="./images/images/pp%20fb.jpeg" alt="Facebook">
+                    <h2>Facebook</h2>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
 
     <footer>
         <p>© 2026 My Link Space</p>
     </footer>
-
 
     <!-- GSAP ANIMATION -->
 
@@ -304,7 +297,6 @@
 
         });
 
-
         // 2. Horizontal scrolling
 
         const track = document.querySelector(".horizontal-track");
@@ -331,7 +323,6 @@
 
         });
 
-
         // 3. Animasi masuk horizontal cards
 
         gsap.from(".horizontal-card", {
@@ -347,7 +338,6 @@
                 toggleActions: "play none none reverse"
             }
         });
-
 
         // 4. Hover animation
 
@@ -379,12 +369,12 @@
 
         });
 
-
         // Refresh ScrollTrigger
 
         window.addEventListener("load", () => {
             ScrollTrigger.refresh();
         });
+
     </script>
 </body>
 </html>
